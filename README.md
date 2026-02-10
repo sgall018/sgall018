@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi, I'm Synthia 👋
 
-<!--
-**sgall018/sgall018** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+I am a Computer Science student at ODU with an interest in cybersecurity and digital forensics. 
 
-Here are some ideas to get you started:
+## Programming Languages
+- Java
+- Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- To be added later
+
+## Contact
+- https://github.com/sgall018
